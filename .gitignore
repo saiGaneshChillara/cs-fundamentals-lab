@@ -1,0 +1,52 @@
+# Compiled object files
+*.o
+*.obj
+
+# Preprocessed source files
+*.i
+*.ii
+
+# Compiled libraries
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+a.out
+
+# Generated build artifacts
+build/
+dist/
+artifacts/
+
+# Debugging artifacts
+core
+core.*
+*.dSYM/
+
+# Temporary files
+*.tmp
+*.swp
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
